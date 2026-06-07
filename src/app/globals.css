@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #1E1F22;
+  --color-surface: #2B2D31;
+  --color-surface-hover: #35373C;
+  --color-surface-active: #3F4148;
+  --color-surface-raised: #313338;
+  --color-border: #3F4148;
+  --color-border-strong: #5C5E66;
+  --color-border-subtle: #2E3035;
+
+  --color-blurple: #5865F2;
+  --color-blurple-hover: #4752C4;
+  --color-blurple-bg: #5865F21A;
+  --color-green: #57F287;
+  --color-green-bg: #57F2871A;
+  --color-yellow: #FEE75C;
+  --color-yellow-bg: #FEE75C1A;
+  --color-red: #ED4245;
+  --color-red-bg: #ED42451A;
+  --color-fuchsia: #EB459E;
+  --color-fuchsia-bg: #EB459E1A;
+
+  --color-text-primary: #DBDEE1;
+  --color-text-secondary: #B5BAC1;
+  --color-text-muted: #72767D;
+  --color-text-link: #00A8FC;
+
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-full: 9999px;
+}
+
+/* Light mode overrides */
+.light {
+  --color-background: #F2F3F5;
+  --color-surface: #FFFFFF;
+  --color-surface-hover: #F2F3F5;
+  --color-surface-active: #E3E5E8;
+  --color-border: #D7D8DB;
+  --color-border-strong: #B5BAC1;
+  --color-text-primary: #313338;
+  --color-text-secondary: #5C5E66;
+  --color-text-muted: #949BA4;
+}
+
+/* Base styles */
+* {
+  border-color: var(--color-border);
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar — Discord-style thin */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1A1B1E;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3F4148;
+}
+
+.light ::-webkit-scrollbar-thumb {
+  background: #CCC;
+}
+
+.light ::-webkit-scrollbar-thumb:hover {
+  background: #AAA;
+}
+
+/* DataTable animations */
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-slide-down {
+  animation: slideDown 0.15s ease-out;
+}
+
+/* Focus ring utility */
+.focus-ring {
+  @apply focus:outline-none focus-visible:ring-2 focus-visible:ring-blurple/50 focus-visible:ring-offset-1 focus-visible:ring-offset-background;
+}

@@ -1,0 +1,150 @@
+nohup: ignoring input
+[Bot] Starting up...
+[Bot] Settings loaded
+[Bot] Commands loaded
+[Bot] Logging in...
+[Bot] Logged in as DBOT#4779
+[Bot] Connected to guild: Magic Short Bus Pt.2
+(node:703159) DeprecationWarning: The ready event has been renamed to clientReady to distinguish it from the gateway READY event and will only emit under that name in v15. Please use clientReady instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[Sync] Starting full sync for guild: Magic Short Bus Pt.2 (954101828025450496)
+[Sync] Fetching members...
+[Sync] Fetched 36 members
+[Sync] Fetching roles...
+[Sync] Fetched 7 roles
+[Sync] Fetching channels...
+[Sync] Fetched 8 channels
+[Sync] Complete: 36 members, 7 roles, 8 channels
+[Bot] Initial sync complete: 36 members, 7 roles, 8 channels
+[MessageSync] Starting message history sync for guild: Magic Short Bus Pt.2 (954101828025450496)
+[MessageSync] Found 6 text channels
+[MessageSync] Indexing #general...
+[MessageSync]   #general page 1: +100 messages (total: 100)
+[MessageSync]   #general page 2: +100 messages (total: 200)
+[MessageSync]   #general page 3: +100 messages (total: 300)
+[MessageSync]   #general page 4: +100 messages (total: 400)
+[MessageSync]   #general page 5: +100 messages (total: 500)
+[MessageSync]   #general page 6: +100 messages (total: 600)
+[MessageSync]   #general page 7: +100 messages (total: 700)
+[MessageSync]   #general page 8: +100 messages (total: 800)
+[MessageSync]   #general page 9: +100 messages (total: 900)
+[MessageSync]   #general page 10: +100 messages (total: 1000)
+[MessageSync]   #general page 11: +100 messages (total: 1100)
+[MessageSync]   #general page 12: +100 messages (total: 1200)
+[MessageSync]   #general page 13: +100 messages (total: 1300)
+[MessageSync]   #general page 14: +100 messages (total: 1400)
+[MessageSync]   #general page 15: +100 messages (total: 1500)
+[MessageSync]   #general page 16: +100 messages (total: 1600)
+[MessageSync]   #general page 17: +100 messages (total: 1700)
+[MessageSync]   #general page 18: +100 messages (total: 1800)
+[MessageSync]   #general page 19: +100 messages (total: 1900)
+[MessageSync]   #general page 20: +100 messages (total: 2000)
+[MessageSync]   #general page 21: +100 messages (total: 2100)
+[MessageSync]   #general page 22: +100 messages (total: 2200)
+[MessageSync]   #general page 23: +100 messages (total: 2300)
+[MessageSync]   #general page 24: +100 messages (total: 2400)
+[MessageSync]   #general page 25: +100 messages (total: 2500)
+[MessageSync]   #general page 26: +100 messages (total: 2600)
+[MessageSync]   #general page 27: +100 messages (total: 2700)
+[MessageSync]   #general page 28: +100 messages (total: 2800)
+[MessageSync]   #general page 29: +100 messages (total: 2900)
+[MessageSync]   #general page 30: +100 messages (total: 3000)
+[MessageSync]   #general page 31: +100 messages (total: 3100)
+[MessageSync]   #general page 32: +100 messages (total: 3200)
+[MessageSync]   #general page 33: +100 messages (total: 3300)
+[MessageSync]   #general page 34: +100 messages (total: 3400)
+[MessageSync]   #general page 35: +100 messages (total: 3500)
+[MessageSync]   #general page 36: +100 messages (total: 3600)
+[MessageSync]   #general page 37: +100 messages (total: 3700)
+[MessageSync]   #general page 38: +100 messages (total: 3800)
+[MessageSync]   #general page 39: +100 messages (total: 3900)
+[MessageSync]   #general page 40: +100 messages (total: 4000)
+[MessageSync]   #general page 41: +100 messages (total: 4100)
+[MessageSync]   #general page 42: +100 messages (total: 4200)
+[MessageSync]   #general page 43: +100 messages (total: 4300)
+[MessageSync]   #general page 44: +100 messages (total: 4400)
+[MessageSync]   #general page 45: +100 messages (total: 4500)
+[MessageSync]   #general page 46: +100 messages (total: 4600)
+[MessageSync]   #general page 47: +100 messages (total: 4700)
+[MessageSync]   #general page 48: +100 messages (total: 4800)
+[MessageSync]   #general page 49: +100 messages (total: 4900)
+[MessageSync]   #general page 50: +100 messages (total: 5000)
+[MessageSync] Finished #general: 5000 messages indexed
+[MessageSync] Indexing #The Country Aisle 4...
+[MessageSync]   #The Country Aisle 4 page 1: +30 messages (total: 30)
+[MessageSync] Finished #The Country Aisle 4: 30 messages indexed
+[MessageSync] Indexing #AFK...
+[MessageSync] Finished #AFK: 0 messages indexed
+[MessageSync] Indexing #Clean mouth club...
+[MessageSync]   #Clean mouth club page 1: +1 messages (total: 1)
+[MessageSync] Finished #Clean mouth club: 1 messages indexed
+[MessageSync] Indexing #media-srv-announcements...
+[MessageSync]   #media-srv-announcements page 1: +100 messages (total: 100)
+[MessageSync]   #media-srv-announcements page 2: +100 messages (total: 200)
+[MessageSync]   #media-srv-announcements page 3: +100 messages (total: 300)
+[MessageSync]   #media-srv-announcements page 4: +100 messages (total: 400)
+[MessageSync]   #media-srv-announcements page 5: +100 messages (total: 500)
+[MessageSync]   #media-srv-announcements page 6: +100 messages (total: 600)
+[MessageSync]   #media-srv-announcements page 7: +100 messages (total: 700)
+[MessageSync]   #media-srv-announcements page 8: +100 messages (total: 800)
+[MessageSync]   #media-srv-announcements page 9: +100 messages (total: 900)
+[MessageSync]   #media-srv-announcements page 10: +100 messages (total: 1000)
+[MessageSync]   #media-srv-announcements page 11: +100 messages (total: 1100)
+[MessageSync]   #media-srv-announcements page 12: +100 messages (total: 1200)
+[MessageSync]   #media-srv-announcements page 13: +100 messages (total: 1300)
+[MessageSync]   #media-srv-announcements page 14: +100 messages (total: 1400)
+[MessageSync]   #media-srv-announcements page 15: +100 messages (total: 1500)
+[MessageSync]   #media-srv-announcements page 16: +100 messages (total: 1600)
+[MessageSync]   #media-srv-announcements page 17: +100 messages (total: 1700)
+[MessageSync]   #media-srv-announcements page 18: +100 messages (total: 1800)
+[MessageSync]   #media-srv-announcements page 19: +100 messages (total: 1900)
+[MessageSync]   #media-srv-announcements page 20: +100 messages (total: 2000)
+[MessageSync]   #media-srv-announcements page 21: +100 messages (total: 2100)
+[MessageSync]   #media-srv-announcements page 22: +100 messages (total: 2200)
+[MessageSync]   #media-srv-announcements page 23: +100 messages (total: 2300)
+[MessageSync]   #media-srv-announcements page 24: +100 messages (total: 2400)
+[MessageSync]   #media-srv-announcements page 25: +100 messages (total: 2500)
+[MessageSync]   #media-srv-announcements page 26: +100 messages (total: 2600)
+[MessageSync]   #media-srv-announcements page 27: +100 messages (total: 2700)
+[MessageSync]   #media-srv-announcements page 28: +100 messages (total: 2800)
+[MessageSync]   #media-srv-announcements page 29: +100 messages (total: 2900)
+[MessageSync]   #media-srv-announcements page 30: +100 messages (total: 3000)
+[MessageSync]   #media-srv-announcements page 31: +100 messages (total: 3100)
+[MessageSync]   #media-srv-announcements page 32: +100 messages (total: 3200)
+[MessageSync]   #media-srv-announcements page 33: +100 messages (total: 3300)
+[MessageSync]   #media-srv-announcements page 34: +100 messages (total: 3400)
+[MessageSync]   #media-srv-announcements page 35: +100 messages (total: 3500)
+[MessageSync]   #media-srv-announcements page 36: +100 messages (total: 3600)
+[MessageSync]   #media-srv-announcements page 37: +100 messages (total: 3700)
+[MessageSync]   #media-srv-announcements page 38: +100 messages (total: 3800)
+[MessageSync]   #media-srv-announcements page 39: +100 messages (total: 3900)
+[MessageSync]   #media-srv-announcements page 40: +100 messages (total: 4000)
+[MessageSync]   #media-srv-announcements page 41: +100 messages (total: 4100)
+[MessageSync]   #media-srv-announcements page 42: +100 messages (total: 4200)
+[MessageSync]   #media-srv-announcements page 43: +100 messages (total: 4300)
+[MessageSync]   #media-srv-announcements page 44: +100 messages (total: 4400)
+[MessageSync]   #media-srv-announcements page 45: +100 messages (total: 4500)
+[MessageSync]   #media-srv-announcements page 46: +100 messages (total: 4600)
+[MessageSync]   #media-srv-announcements page 47: +100 messages (total: 4700)
+[MessageSync]   #media-srv-announcements page 48: +100 messages (total: 4800)
+[MessageSync]   #media-srv-announcements page 49: +100 messages (total: 4900)
+[MessageSync]   #media-srv-announcements page 50: +100 messages (total: 5000)
+[MessageSync] Finished #media-srv-announcements: 5000 messages indexed
+[MessageSync] Indexing #auto-bots-assemble...
+[MessageSync]   #auto-bots-assemble page 1: +100 messages (total: 100)
+[MessageSync]   #auto-bots-assemble page 2: +100 messages (total: 200)
+[MessageSync]   #auto-bots-assemble page 3: +100 messages (total: 300)
+[MessageSync]   #auto-bots-assemble page 4: +100 messages (total: 400)
+[MessageSync]   #auto-bots-assemble page 5: +100 messages (total: 500)
+[MessageSync]   #auto-bots-assemble page 6: +100 messages (total: 600)
+[MessageSync]   #auto-bots-assemble page 7: +100 messages (total: 700)
+[MessageSync]   #auto-bots-assemble page 8: +100 messages (total: 800)
+[MessageSync]   #auto-bots-assemble page 9: +100 messages (total: 900)
+[MessageSync]   #auto-bots-assemble page 10: +100 messages (total: 1000)
+[MessageSync]   #auto-bots-assemble page 11: +100 messages (total: 1100)
+[MessageSync]   #auto-bots-assemble page 12: +100 messages (total: 1200)
+[MessageSync]   #auto-bots-assemble page 13: +100 messages (total: 1300)
+[MessageSync]   #auto-bots-assemble page 14: +73 messages (total: 1373)
+[MessageSync] Finished #auto-bots-assemble: 1373 messages indexed
+[MessageSync] Complete: 11404 messages across 5 channels
+[Bot] Message history sync: 11404 messages from 5 channels
