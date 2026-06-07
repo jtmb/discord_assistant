@@ -3,6 +3,7 @@ import { Inter, JetBrains_Mono } from "next/font/google";
 import { ThemeProvider } from "next-themes";
 import { Toaster } from "sonner";
 import { SessionProvider } from "next-auth/react";
+import { ensureCredentialsLoaded } from "@/lib/init";
 import "./globals.css";
 
 const inter = Inter({
@@ -22,11 +23,14 @@ export const metadata: Metadata = {
   description: "Self-hosted web panel for managing your Discord server — analytics, moderation, automation, AI, games, and more.",
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
+  // Preload encrypted credentials from DB into memory on first request
+  await ensureCredentialsLoaded();
+
   return (
     <html lang="en" suppressHydrationWarning>
       <body className={`${inter.variable} ${jetbrainsMono.variable} font-sans antialiased`}>

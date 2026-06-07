@@ -5,6 +5,7 @@
 import { Client, GatewayIntentBits, Partials } from "discord.js";
 import { db } from "@/lib/db";
 import { preloadSettings, getSetting, getBooleanSetting } from "@/lib/settings";
+import { preloadCredentials } from "@/lib/credentials";
 import { eventBus } from "@/lib/sse";
 import { logEvent } from "@/lib/logging";
 import { handleReady } from "./events/ready";
@@ -47,6 +48,14 @@ async function start() {
     console.log("[Bot] Settings loaded");
   } catch (err) {
     console.error("[Bot] Failed to load settings:", err);
+  }
+
+  // Preload encrypted credentials from DB into memory
+  try {
+    await preloadCredentials();
+    console.log("[Bot] Credentials loaded");
+  } catch (err) {
+    console.error("[Bot] Failed to load credentials:", err);
   }
 
   const token = await getSetting("discord.bot_token");

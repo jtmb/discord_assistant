@@ -21,7 +21,7 @@ export async function POST(request: Request) {
       );
     }
 
-    writeCredentials({ DISCORD_CLIENT_ID, DISCORD_CLIENT_SECRET });
+    await writeCredentials({ DISCORD_CLIENT_ID, DISCORD_CLIENT_SECRET });
 
     // Verify they were saved
     if (!hasDiscordCredentials()) {

@@ -29,6 +29,11 @@ yarn-error.log*
 .env
 .env*.local
 
+# secrets (never commit credentials or tokens)
+data/credentials.json
+data/*.key
+data/*.pem
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
